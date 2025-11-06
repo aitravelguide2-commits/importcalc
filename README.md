@@ -195,4 +195,3 @@ For questions or issues with the N8N webhook integration:
 ---
 
 **Built with ❤️ using React and N8N**
-
